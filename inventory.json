@@ -1,7 +1,7 @@
 {
   "dealership": "Cariboo Ford Ltd",
-  "generated_at": "2026-11-16T16:07:34",
-  "vehicle_count": 41,
+  "generated_at": "2026-11-17T17:21:12",
+  "vehicle_count": 40,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -153,12 +153,6 @@
       "name": "New2026FordF-150",
       "vin": "1FTFW7L89TFB82432",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/c47417bc6201.html",
-      "condition": "new"
-    },
-    {
-      "name": "New2026FordF-150",
-      "vin": "1FTFW1RG7TFC17013",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/9c56df7ed6ac.html",
       "condition": "new"
     },
     {
