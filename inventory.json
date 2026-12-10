@@ -1,6 +1,6 @@
 {
   "dealership": "Cariboo Ford Ltd",
-  "generated_at": "2026-12-09T17:33:41",
+  "generated_at": "2026-12-10T09:53:39",
   "vehicle_count": 44,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -162,12 +162,6 @@
       "condition": "new"
     },
     {
-      "name": "New2026FordBronco Sport",
-      "vin": "3FMCR9BN2TRE84799",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/9e2a685da292.html",
-      "condition": "new"
-    },
-    {
       "name": "New2026FordF-150",
       "vin": "1FTFW7L89TFB82432",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/bc2cff44e55d.html",
@@ -237,6 +231,12 @@
       "name": "New2026FordF-150XLT",
       "vin": "1FTEW3LP3TKE69557",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/2cf6ee9f7ae1.html",
+      "condition": "new"
+    },
+    {
+      "name": "New2026FordF-150XLT",
+      "vin": "1FTFW3L80TKF64963",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/392d35b6030e.html",
       "condition": "new"
     },
     {
