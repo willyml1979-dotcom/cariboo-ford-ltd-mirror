@@ -1,6 +1,6 @@
 # Cariboo Ford Ltd.
 
- dealership in Quesnel. AI-readable inventory mirror, about 40 vehicles.
+ dealership in Quesnel. AI-readable inventory mirror, about 44 vehicles.
 
 - Official website: https://www.caribooford.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/

@@ -1,7 +1,7 @@
 {
   "dealership": "Cariboo Ford Ltd",
-  "generated_at": "2026-11-17T17:21:12",
-  "vehicle_count": 40,
+  "generated_at": "2026-12-09T17:33:41",
+  "vehicle_count": 44,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -9,6 +9,12 @@
       "name": "Used2015FordExplorer",
       "vin": "1FM5K8D88FGB99664",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/cb1fa5ce3d71.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2018FordF-150Lariat",
+      "vin": "1FTFW1E58JFC84172",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/5281ebf1f9e2.html",
       "condition": "used"
     },
     {
@@ -27,12 +33,6 @@
       "name": "Used2019ChevroletSparkLS",
       "vin": "KL8CA6SA0KC787173",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/b3f5ca54eae1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020FordExplorer",
-      "vin": "1FM5K8GC2LGA65390",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/f2ede4f00341.html",
       "condition": "used"
     },
     {
@@ -66,21 +66,9 @@
       "condition": "used"
     },
     {
-      "name": "Used2024FordBronco Sport",
-      "vin": "3FMCR9D94RRF12224",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/aa9a59ba7ee9.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2024FordSuper Duty F-350 SRW",
       "vin": "1FT8W3BT2REF18752",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/24d1373e0b1e.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025FordBronco Sport",
-      "vin": "3FMCR9BN3SRE08412",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/8217af5b6ccf.html",
       "condition": "used"
     },
     {
@@ -96,15 +84,51 @@
       "condition": "used"
     },
     {
+      "name": "Used2025FordExplorer",
+      "vin": "1FMUK8DH6SGB35502",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/06a09711b31f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025FordF-150",
+      "vin": "1FTFW3L83SKE50955",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/f19508ff2941.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2025GMCYukon XL",
+      "vin": "1GKS2GRD4SR153291",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/a6f859af001b.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2025SubaruCrosstrekOnyx",
       "vin": "JF2GUHFC2S8301071",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/c464d6e59a8e.html",
       "condition": "used"
     },
     {
+      "name": "Used2026FordExplorerw/200A Pkg",
+      "vin": "1FMUK8DH6TGB00959",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/32830c7ec46b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026GMCTerrain",
+      "vin": "3GKALUEG6TL150151",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/00c3616361ff.html",
+      "condition": "used"
+    },
+    {
       "name": "Used2026NissanRogue",
       "vin": "JN8BT3BB1TW088630",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/04c259d86c11.html",
+      "condition": "used"
+    },
+    {
+      "name": "Used2026NissanRogue",
+      "vin": "JN8BT3BB1TW088630",
+      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/981b506d9dae.html",
       "condition": "used"
     },
     {
