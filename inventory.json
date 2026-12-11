@@ -1,7 +1,7 @@
 {
   "dealership": "Cariboo Ford Ltd",
-  "generated_at": "2026-12-10T09:53:39",
-  "vehicle_count": 44,
+  "generated_at": "2026-12-10T21:01:12",
+  "vehicle_count": 40,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -18,12 +18,6 @@
       "condition": "used"
     },
     {
-      "name": "Used2018FordF-150XLT",
-      "vin": "1FTFW1E57JKE20718",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/2e92b7885370.html",
-      "condition": "used"
-    },
-    {
       "name": "Used2019ChevroletSparkLS",
       "vin": "KL8CA6SA0KC787173",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/aa9c75514aff.html",
@@ -33,12 +27,6 @@
       "name": "Used2019ChevroletSparkLS",
       "vin": "KL8CA6SA0KC787173",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/b3f5ca54eae1.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2020FordSuper Duty F-450 DRW",
-      "vin": "1FT8W4DT3LEE91636",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/c1e8d275ab64.html",
       "condition": "used"
     },
     {
@@ -63,12 +51,6 @@
       "name": "Used2022FordBronco Sport",
       "vin": "3FMCR9B62NRE05742",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/dc862436d8e5.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2024FordSuper Duty F-350 SRW",
-      "vin": "1FT8W3BT2REF18752",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/24d1373e0b1e.html",
       "condition": "used"
     },
     {
@@ -99,12 +81,6 @@
       "name": "Used2025GMCYukon XL",
       "vin": "1GKS2GRD4SR153291",
       "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/a6f859af001b.html",
-      "condition": "used"
-    },
-    {
-      "name": "Used2025SubaruCrosstrekOnyx",
-      "vin": "JF2GUHFC2S8301071",
-      "url": "https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/c464d6e59a8e.html",
       "condition": "used"
     },
     {

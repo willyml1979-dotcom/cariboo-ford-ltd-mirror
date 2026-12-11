@@ -7,7 +7,7 @@ Cariboo Ford Ltd. is a  dealership in Quesnel. This site is an AI-readable mirro
 - You need the link to a specific vehicle page or to the dealership's official website.
 
 ## What is here
-- Vehicle pages: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/ and https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/ (about 44 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
+- Vehicle pages: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/used/ and https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/new/ (about 40 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
 - Index of all vehicles: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/inventory.json (VIN, year, make, model, price and link).
 - Sitemap: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/sitemap.xml
 - Summary: https://willyml1979-dotcom.github.io/cariboo-ford-ltd-mirror/llms.txt
